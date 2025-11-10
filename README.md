@@ -168,6 +168,5 @@ This project is licensed under the MIT License – see the LICENSE
 
 For any questions or suggestions, feel free to reach out:
 Atharva Dhorje
-Email: [your-email@example.com
-]
-LinkedIn: [Your LinkedIn profile link]
+Email: [atharva14122002@gmail.com]
+LinkedIn: [www.linkedin.com/in/atharvadhorje]
